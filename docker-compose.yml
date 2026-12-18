@@ -1,0 +1,9 @@
+# Linux: host networking lets the container reach a hub that listens on 127.0.0.1:8090.
+# On Docker Desktop, remove network_mode, add `ports: ["8000:8000"]` and point FACEONLIVE_URL at http://host.docker.internal:8090
+# (start the hub with IDENTITY_API_HOST=0.0.0.0 so it is reachable from the container).
+services:
+  ekyc:
+    build: .
+    network_mode: host
+    env_file: .env
+    command: uvicorn app.main:app --host 127.0.0.1 --port 8000

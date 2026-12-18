@@ -1,0 +1,20 @@
+:root { --ink:#17120d; --muted:#6f6558; --line:#e0d7ca; --bg:#f7f4ef; --ok:#1c7a4a; --bad:#b3261e; --accent:#d9731f; }
+* { box-sizing: border-box; }
+body { margin:0; font:16px/1.5 system-ui, sans-serif; color:var(--ink); background:var(--bg); }
+main { max-width: 720px; margin: 0 auto; padding: 32px 20px 64px; }
+h1 { font-size: 28px; margin: 0 0 8px; }
+.lead { color: var(--muted); margin: 0 0 24px; }
+form { display: grid; gap: 12px; background:#fff; border:1px solid var(--line); padding: 20px; }
+.slot { display:grid; gap:6px; font-weight:600; }
+.opt { font-weight:400; color:var(--muted); }
+input[type=file] { font-weight:400; }
+button { padding: 12px 18px; border:0; background:var(--accent); color:#fff; font:600 16px system-ui; cursor:pointer; }
+button:disabled { opacity:.5; cursor:wait; }
+#msg { min-height: 1.5em; color: var(--muted); }
+.badge { display:inline-block; padding:2px 12px; color:#fff; }
+.badge.pass { background: var(--ok); } .badge.fail { background: var(--bad); }
+#steps { padding-left: 20px; display:grid; gap:10px; }
+#steps li { background:#fff; border:1px solid var(--line); padding:12px 14px; list-style-position: inside; }
+#steps li.ok { border-left: 4px solid var(--ok); } #steps li.no { border-left: 4px solid var(--bad); } #steps li.skip { border-left: 4px solid var(--line); color: var(--muted); }
+#steps small { display:block; color: var(--muted); margin-top: 4px; word-break: break-word; }
+.foot { margin-top: 28px; color: var(--muted); font-size: 14px; }

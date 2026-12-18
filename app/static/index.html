@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>eKYC reference app: ID document + selfie verification</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<main>
+  <h1>eKYC reference app</h1>
+  <p class="lead">Upload an ID document and a selfie. The app reads the document, checks it is genuine, checks the selfie is a live person and matches the faces, one Identity Hub call per step.</p>
+  <form id="f">
+    <label class="slot">ID front <input type="file" name="document_front" accept="image/*" required></label>
+    <label class="slot">ID back <span class="opt">(optional)</span> <input type="file" name="document_back" accept="image/*"></label>
+    <label class="slot">Selfie <input type="file" name="selfie" accept="image/*" required></label>
+    <button id="go" type="submit">Verify</button>
+  </form>
+  <p id="msg" role="status"></p>
+  <section id="out" hidden>
+    <h2>Decision: <span id="decision" class="badge"></span></h2>
+    <ul id="reasons"></ul>
+    <ol id="steps"></ol>
+  </section>
+  <p class="foot">Demo app. It stores nothing and has no sign-in: put it behind your own auth before exposing it. Built on the <a href="https://github.com/FaceOnLive/faceonlive-python">FaceOnLive Python client</a>.</p>
+</main>
+<script src="/static/app.js"></script>
+</body>
+</html>

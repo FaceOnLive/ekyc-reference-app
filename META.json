@@ -1,0 +1,24 @@
+{
+  "description": "eKYC reference app: ID document OCR, document liveness, selfie liveness and face match in one open-source onboarding flow (FastAPI).",
+  "topics": [
+    "ekyc",
+    "kyc",
+    "kyc-verification",
+    "id-verification",
+    "identity-verification",
+    "face-liveness-detection",
+    "face-matching",
+    "face-recognition",
+    "document-liveness",
+    "ocr",
+    "onboarding",
+    "fastapi",
+    "python",
+    "reference-implementation",
+    "anti-spoofing",
+    "faceonlive",
+    "sample-app",
+    "id-document-recognition"
+  ],
+  "homepage": "https://solutions.faceonlive.si/docs?utm_source=github&utm_medium=repo&utm_campaign=ekyc-reference-app#clients"
+}
